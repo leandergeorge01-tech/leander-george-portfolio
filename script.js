@@ -7,7 +7,7 @@
   const PLACES = {
     Kuwait: { title: 'Kuwait', years: 'Early years', story: "Grew up in Kuwait, where school years in the Gulf's international community built an early ease with different cultures, accents and ways of working.", langs: ['English', 'Hindi', 'Malayalam'] },
     India: { title: 'India', years: '2019 – 2023', story: 'Moved to Kerala for a B.Tech in Civil Engineering at MBCET, led the NATPAC road-safety study that became a Springer publication, then ran supply-chain operations across 38 locations at BDS Global Ventures.', langs: ['Malayalam', 'Hindi', 'Tamil'] },
-    USA: { title: 'USA', years: 'Jan – Jul 2024', story: "Master's in Civil Engineering at Florida Institute of Technology, focused on advanced structural analysis and design. Served as a Student Government Association Senator for a diverse student body.", langs: ['English', 'Spanish'] },
+    USA: { title: 'USA', years: 'Jan – Jul 2024', story: "Postgraduate civil engineering coursework at Florida Institute of Technology, focused on advanced structural analysis and design. Served as a Student Government Association Senator for a diverse student body.", langs: ['English', 'Spanish'] },
     Australia: { title: 'Australia', years: '2025 – now', story: "Now in Adelaide for a Master of Construction Management at the University of Adelaide, working front-of-house in SkyCity's VIP rooms alongside study. Home base.", langs: ['English', 'French'] },
   };
 
@@ -15,7 +15,7 @@
     hard: [
       ['AutoCAD', 'Certified', 'Certified by Autodesk, March 2021. Used through B.Tech design coursework and academic projects.'],
       ['Revit', 'Certified', 'Certified by L&T EduTech, March 2023, BIM workflows for architecture, engineering, and construction.'],
-      ['ANSYS', 'Graduate-trained', "Finite element analysis through the Master's in Civil Engineering at Florida Tech."],
+      ['ANSYS', 'Graduate-trained', "Finite element analysis through the postgraduate civil engineering coursework at Florida Tech."],
       ['Primavera', 'Graduate-trained', 'Project scheduling and lifecycle management, applied in construction management study.'],
       ['ETABS', 'Graduate-trained', 'Structural analysis and design of building systems.'],
       ['STADD Pro', 'Graduate-trained', 'Structural analysis and design across steel and concrete systems.'],
@@ -28,7 +28,7 @@
       ['Negotiation & Financial Planning', 'Proven', 'Financial planning at BDS Global Ventures improved business efficiency by 8% and cut operational costs by 5%; relationships with 25 retailers and wholesalers.'],
       ['Leadership & Teamwork', 'Proven', 'Team lead of 4 on the NATPAC road-safety study; SGA Senator at Florida Tech; Fundraising Committee Head, ASCE-MBCET Chapter.'],
       ['Innovative Problem-Solving', 'Proven', 'Traffic gap analysis for the published research; streamlining logistics and inventory across 38 locations in Kerala.'],
-      ['Adaptability & Time Management', 'Proven', 'Engineering, operations, retail and hospitality across four countries, while studying for a second master’s.'],
+      ['Adaptability & Time Management', 'Proven', 'Engineering, operations, retail and hospitality across four countries, while studying for a Master of Construction Management.'],
     ],
   };
 
